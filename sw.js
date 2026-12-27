@@ -1,8 +1,8 @@
 // A new release waits until the previous planner windows close.
-const assets = {"index.html":"sha256-zrRLKvy+e1e1Nc2Ual8HbImI8fq1llwSrr0NZbNJ5v8=","manifest.webmanifest":"sha256-JzlolEB+htZadtPUsrSUU0PEF9x/ZGUYhxPq9qJz5w4=","icon-180.png":"sha256-nv7am71di6dKsPPh+whe4y/Er1g7p1AhxuSYhHZHfz0=","icon-192.png":"sha256-344QYXRTWFOGLxiAtdJ0G5gX09az9Iu2RzHGrBrLy3A=","icon-512.png":"sha256-XzkyJ7WGekPuWVWAp+ZxAPpaN0JxGV7ADF1Ap1cJOLw=","maskable-512.png":"sha256-XzkyJ7WGekPuWVWAp+ZxAPpaN0JxGV7ADF1Ap1cJOLw="}
+const assets = {"index.html":"sha256-c64kYIqC9IFvtwdq6uhfh2pvRZQE9wwimAeso5Tj/08=","manifest.webmanifest":"sha256-JzlolEB+htZadtPUsrSUU0PEF9x/ZGUYhxPq9qJz5w4=","icon-180.png":"sha256-nv7am71di6dKsPPh+whe4y/Er1g7p1AhxuSYhHZHfz0=","icon-192.png":"sha256-344QYXRTWFOGLxiAtdJ0G5gX09az9Iu2RzHGrBrLy3A=","icon-512.png":"sha256-XzkyJ7WGekPuWVWAp+ZxAPpaN0JxGV7ADF1Ap1cJOLw=","maskable-512.png":"sha256-XzkyJ7WGekPuWVWAp+ZxAPpaN0JxGV7ADF1Ap1cJOLw="}
 const scope = self.registration.scope
 const prefix = 'tempo-shell:' + scope + ':'
-const current = prefix + '528eddf9c14d4974bf8462e44cc636e1997ca7fe95b7b0a7f77124fcc86bc46c'
+const current = prefix + 'ea7a63c95856cb8eb76a400177082a9cca5a4c2bbc40daeafbc90f806c7cf0c2'
 self.addEventListener('install', (event) => {
   const requests = Object.entries(assets).map(
     ([name, integrity]) => new Request(new URL(name, scope), { cache: 'reload', integrity }),
